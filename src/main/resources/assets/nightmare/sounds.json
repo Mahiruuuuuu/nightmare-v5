@@ -1,0 +1,72 @@
+{
+  "theme": {
+    "sounds": [
+      "nightmare:theme"
+    ]
+  },
+  "appear": {
+    "sounds": [
+      "nightmare:appear"
+    ]
+  },
+  "whisper": {
+    "sounds": [
+      "nightmare:whisper"
+    ]
+  },
+  "steps": {
+    "sounds": [
+      "nightmare:steps"
+    ]
+  },
+  "strike": {
+    "sounds": [
+      "nightmare:strike"
+    ]
+  },
+  "scare": {
+    "sounds": [
+      "nightmare:scare"
+    ]
+  },
+  "vanish": {
+    "sounds": [
+      "nightmare:vanish"
+    ]
+  },
+  "heartbeat": {
+    "sounds": [
+      "nightmare:heartbeat"
+    ]
+  },
+  "screech": {
+    "sounds": [
+      "nightmare:screech"
+    ]
+  },
+  "crunch": {
+    "sounds": [
+      "nightmare:crunch"
+    ]
+  },
+  "gurgle": {
+    "sounds": [
+      "nightmare:gurgle"
+    ]
+  },
+  "skitter": {
+    "sounds": [
+      "nightmare:skitter"
+    ]
+  },
+  "squelch": {
+    "sounds": [
+      "nightmare:squelch"
+    ]
+  },
+  "chitter": {
+    "sounds": [
+      "nightmare:chitter"
+    ]
+  }
+}
